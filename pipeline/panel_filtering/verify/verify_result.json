@@ -1,0 +1,25 @@
+{
+ "n_reviewed": 100,
+ "counts": {
+  "yes": 99,
+  "no": 1
+ },
+ "precision": 0.99,
+ "wilson95": [
+  94.55,
+  99.82
+ ],
+ "precision_lower_unclear_as_fail": 0.99,
+ "precision_upper_unclear_as_human": 0.99,
+ "failures": [
+  {
+   "vid": "V047",
+   "verdict": "no",
+   "note": "U87 xenograft: human glioblastoma cell line in a mouse host, dosed mg/kg; not a human patient specimen",
+   "journal": "International journal of molecular sciences",
+   "mesh": [
+    "Humans"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,592 @@
+{
+ "note": "Review verdict. `adopt` carries the guard the term is adopted UNDER, which is not always the guard round 1 measured it with: where 's own matcher guarded a term (guards_v4.py) the  guard is restored, and where the round-1 sample read showed a specific off-target class a reject pattern is added. Families: TUMOUR/HISTO/INVADE/MOUSE/IMAGING/BONEMX/VESSEL/RENAL/FUNGUS. `reject_prefix` is matched against the text immediately before the hit, like the global `non` rule.",
+ "coordinates": {
+  "solid_architecture": {
+   "parents": [
+    "growth_pattern"
+   ],
+   "adopt": [
+    {
+     "term": "solid nest",
+     "guard": {
+      "require": "TUMOUR"
+     }
+    },
+    {
+     "term": "solid sheet"
+    },
+    {
+     "term": "diffuse sheet"
+    },
+    {
+     "term": "solid area",
+     "guard": {
+      "require": "TUMOUR"
+     }
+    },
+    {
+     "term": "sheets of tumor cell"
+    },
+    {
+     "term": "sheets of tumour cell"
+    },
+    {
+     "term": "solid proliferation"
+    },
+    {
+     "term": "solid type"
+    },
+    {
+     "term": "sheet like arrangement"
+    },
+    {
+     "term": "solid islands"
+    },
+    {
+     "term": "solid tumor nest"
+    },
+    {
+     "term": "solid formation"
+    }
+   ]
+  },
+  "infiltrative_growth": {
+   "parents": [
+    "growth_pattern"
+   ],
+   "adopt": [
+    {
+     "term": "infiltrative",
+     "guard": {
+      "require": "TUMOUR"
+     }
+    },
+    {
+     "term": "infiltrative margin"
+    },
+    {
+     "term": "infiltrative border"
+    },
+    {
+     "term": "infiltrative nest"
+    },
+    {
+     "term": "infiltrating growth"
+    },
+    {
+     "term": "permeative growth"
+    }
+   ]
+  },
+  "papillary_architecture": {
+   "parents": [
+    "growth_pattern"
+   ],
+   "adopt": [
+    {
+     "term": "papillary structure",
+     "guard": {
+      "reject_prefix": "micro|pseudo"
+     }
+    },
+    {
+     "term": "fibrovascular core"
+    },
+    {
+     "term": "papillary architecture",
+     "guard": {
+      "reject_prefix": "micro|pseudo"
+     }
+    },
+    {
+     "term": "papillae",
+     "guard": {
+      "require": "TUMOUR",
+      "reject": "dermal papilla|lingual papilla|renal papilla|filiform|papillae of the dermis"
+     }
+    },
+    {
+     "term": "papillary projection",
+     "guard": {
+      "reject_prefix": "micro|pseudo"
+     }
+    },
+    {
+     "term": "papillary proliferation",
+     "guard": {
+      "reject_prefix": "micro|pseudo"
+     }
+    },
+    {
+     "term": "papillary formation",
+     "guard": {
+      "reject_prefix": "micro|pseudo"
+     }
+    },
+    {
+     "term": "papillary frond",
+     "guard": {
+      "reject_prefix": "micro|pseudo"
+     }
+    },
+    {
+     "term": "papillary configuration",
+     "guard": {
+      "reject_prefix": "micro|pseudo"
+     }
+    },
+    {
+     "term": "complex papillary"
+    },
+    {
+     "term": "papillary tuft"
+    }
+   ]
+  },
+  "cribriform_architecture": {
+   "parents": [
+    "growth_pattern"
+   ],
+   "adopt": [
+    {
+     "term": "cribriform"
+    }
+   ]
+  },
+  "trabecular_architecture": {
+   "parents": [
+    "growth_pattern"
+   ],
+   "adopt": [
+    {
+     "term": "trabecular",
+     "guard": {
+      "require": "TUMOUR",
+      "reject": "BONEMX"
+     }
+    },
+    {
+     "term": "trabeculae",
+     "guard": {
+      "require": "TUMOUR",
+      "reject": "BONEMX"
+     }
+    },
+    {
+     "term": "cord like pattern"
+    },
+    {
+     "term": "cord like growth"
+    }
+   ]
+  },
+  "storiform_architecture": {
+   "parents": [
+    "growth_pattern"
+   ],
+   "adopt": [
+    {
+     "term": "storiform",
+     "guard": {
+      "require": "TUMOUR",
+      "reject": "storiform fibrosis|fibrosis|IgG4|sclerosing|Riedel|autoimmune pancreatitis"
+     }
+    }
+   ]
+  },
+  "lepidic_growth": {
+   "parents": [
+    "growth_pattern"
+   ],
+   "adopt": []
+  },
+  "nodal_metastasis": {
+   "parents": [
+    "lymph_node_status"
+   ],
+   "adopt": [
+    {
+     "term": "lymph node metastases",
+     "guard": {
+      "require": "HISTO",
+      "reject": [
+       "IMAGING",
+       "MOUSE"
+      ]
+     }
+    }
+   ]
+  },
+  "tumour_infiltrating_lymphocytes": {
+   "parents": [
+    "host_response"
+   ],
+   "adopt": [
+    {
+     "term": "lymphocyte infiltration",
+     "guard": {
+      "require": "TUMOUR",
+      "reject": "MOUSE"
+     }
+    }
+   ]
+  },
+  "inflammatory_infiltrate": {
+   "parents": [
+    "host_response"
+   ],
+   "adopt": [
+    {
+     "term": "inflammatory cell infiltrate",
+     "guard": {
+      "require": "TUMOUR"
+     }
+    },
+    {
+     "term": "inflammatory cell infiltration",
+     "guard": {
+      "require": "TUMOUR"
+     }
+    },
+    {
+     "term": "inflammatory infiltration",
+     "guard": {
+      "require": "TUMOUR"
+     }
+    },
+    {
+     "term": "mixed inflammatory infiltrate",
+     "guard": {
+      "require": "TUMOUR"
+     }
+    },
+    {
+     "term": "neutrophilic infiltrate",
+     "guard": {
+      "require": "TUMOUR"
+     }
+    },
+    {
+     "term": "eosinophilic infiltrate",
+     "guard": {
+      "require": "TUMOUR"
+     }
+    },
+    {
+     "term": "plasma cell infiltrate",
+     "guard": {
+      "require": "TUMOUR"
+     }
+    },
+    {
+     "term": "mononuclear infiltrate",
+     "guard": {
+      "require": "TUMOUR"
+     }
+    }
+   ]
+  },
+  "in_situ_component": {
+   "parents": [
+    "in_situ_vs_invasive"
+   ],
+   "adopt": [
+    {
+     "term": "pagetoid spread"
+    },
+    {
+     "term": "paget disease"
+    },
+    {
+     "term": "in situ lesion",
+     "guard": {
+      "reject": "INSITU_REJ"
+     }
+    }
+   ]
+  },
+  "invasive_component": {
+   "parents": [
+    "in_situ_vs_invasive",
+    "invasive_malignancy"
+   ],
+   "adopt": [
+    {
+     "term": "invasive",
+     "guard": {
+      "require": "TUMOUR",
+      "reject": "minimally invasive|invasive procedure|invasive surgery|invasive monitoring|invasive ventilation"
+     }
+    },
+    {
+     "term": "invading",
+     "guard": {
+      "require": "TUMOUR"
+     }
+    },
+    {
+     "term": "dermal invasion"
+    },
+    {
+     "term": "infiltrating ductal carcinoma"
+    },
+    {
+     "term": "stromal infiltration",
+     "guard": {
+      "require": "TUMOUR"
+     }
+    }
+   ]
+  },
+  "cytologic_atypia": {
+   "parents": [
+    "atypical_features"
+   ],
+   "adopt": [
+    {
+     "term": "atypical",
+     "guard": {
+      "require": "HISTO",
+      "reject": "atypical teratoid|atypical mitos|atypical cast"
+     }
+    },
+    {
+     "term": "anaplasia",
+     "guard": {
+      "require": "HISTO"
+     }
+    }
+   ]
+  },
+  "vasculitis_arteritis": {
+   "parents": [
+    "vasculitis"
+   ],
+   "adopt": [
+    {
+     "term": "phlebitis"
+    },
+    {
+     "term": "transmural inflammation",
+     "guard": {
+      "require": "VESSEL"
+     }
+    },
+    {
+     "term": "endotheliitis"
+    },
+    {
+     "term": "endothelialitis"
+    },
+    {
+     "term": "venulitis"
+    },
+    {
+     "term": "leukocytoclastic"
+    },
+    {
+     "term": "perivasculitis"
+    }
+   ]
+  },
+  "mitotic_activity": {
+   "parents": [
+    "mitotic_activity"
+   ],
+   "adopt": []
+  },
+  "nuclear_pleomorphism": {
+   "parents": [
+    "nuclear_pleomorphism"
+   ],
+   "adopt": [
+    {
+     "term": "pleomorphic",
+     "guard": {
+      "require": "HISTO",
+      "reject": "pleomorphic adenoma"
+     }
+    },
+    {
+     "term": "anisonucleosis"
+    },
+    {
+     "term": "nuclear polymorphism"
+    },
+    {
+     "term": "variation in nuclear size"
+    },
+    {
+     "term": "anisokaryosis"
+    }
+   ]
+  },
+  "sarcomatoid_features": {
+   "parents": [
+    "sarcomatoid_features"
+   ],
+   "adopt": []
+  },
+  "dysplasia": {
+   "parents": [
+    "dysplasia"
+   ],
+   "adopt": []
+  },
+  "tumor_budding": {
+   "parents": [
+    "tumor_budding"
+   ],
+   "adopt": [
+    {
+     "term": "bd1"
+    },
+    {
+     "term": "bd2"
+    }
+   ]
+  },
+  "lymphovascular_invasion": {
+   "parents": [
+    "lymphovascular_invasion"
+   ],
+   "adopt": [
+    {
+     "term": "tumor emboli"
+    },
+    {
+     "term": "tumour emboli"
+    },
+    {
+     "term": "intravascular tumor"
+    },
+    {
+     "term": "angioinvasion",
+     "guard": {
+      "require": "TUMOUR",
+      "reject": "FUNGUS"
+     }
+    },
+    {
+     "term": "angioinvasive",
+     "guard": {
+      "require": "TUMOUR",
+      "reject": "FUNGUS"
+     }
+    }
+   ]
+  },
+  "perineural_invasion": {
+   "parents": [
+    "perineural_invasion"
+   ],
+   "adopt": []
+  },
+  "tumor_necrosis": {
+   "parents": [
+    "tumor_necrosis"
+   ],
+   "adopt": [
+    {
+     "term": "coagulative necrosis",
+     "guard": {
+      "require": "TUMOUR",
+      "reject": "necrosis factor|\\bTNF\\b|necrosis[\\s-]*factor"
+     }
+    }
+   ]
+  },
+  "ulceration": {
+   "parents": [
+    "ulceration"
+   ],
+   "adopt": [
+    {
+     "term": "ulcer",
+     "guard": {
+      "require": "HISTO"
+     }
+    },
+    {
+     "term": "ulcerated",
+     "guard": {
+      "require": "HISTO"
+     }
+    },
+    {
+     "term": "ulcerative",
+     "guard": {
+      "require": "HISTO",
+      "reject": "ulcerative colitis"
+     }
+    }
+   ]
+  },
+  "histologic_calcification": {
+   "parents": [
+    "histologic_calcification"
+   ],
+   "adopt": [
+    {
+     "term": "calcified",
+     "guard": {
+      "require": "HISTO"
+     }
+    },
+    {
+     "term": "psammoma body"
+    },
+    {
+     "term": "calcium deposit",
+     "guard": {
+      "require": "HISTO"
+     }
+    },
+    {
+     "term": "calcospherite"
+    }
+   ]
+  },
+  "interstitial_inflammation": {
+   "parents": [
+    "interstitial_inflammation"
+   ],
+   "adopt": [
+    {
+     "term": "interstitial infiltration",
+     "guard": {
+      "require": "RENAL",
+      "reject": "MOUSE"
+     }
+    },
+    {
+     "term": "interstitial lymphocytic",
+     "guard": {
+      "require": "RENAL",
+      "reject": "MOUSE"
+     }
+    },
+    {
+     "term": "interstitial inflammatory cell",
+     "guard": {
+      "require": "RENAL",
+      "reject": "MOUSE"
+     }
+    },
+    {
+     "term": "interstitial mononuclear",
+     "guard": {
+      "require": "RENAL",
+      "reject": "MOUSE"
+     }
+    },
+    {
+     "term": "tubulitis",
+     "guard": {
+      "reject": "MOUSE"
+     }
+    }
+   ]
+  }
+ }
+}
