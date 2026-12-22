@@ -4,7 +4,7 @@
 
 Xinhe Zhang, Bojan Karlaš, Minjun Kim, Arnau Marin-Llobet, Pengfei Jin, Yichen Wu, Na Li, Yevgeniy Semenov, Quanzheng Li
 
-[Project page](https://xinhez.github.io/pace/) · [Dataset](https://huggingface.co/datasets/xinhez/PaCE) · [Code](https://github.com/xinhez/pace)
+[Project page](https://xinhez.github.io/pace/) · [Paper](https://arxiv.org/abs/2612.32435) · [Dataset](https://huggingface.co/datasets/xinhez/PaCE) · [Code](https://github.com/xinhez/pace)
 
 PaCE (Pathology Concept Examples) compares pathology foundation models in one
 space of named morphology factors: what their features encode, and what their
@@ -94,7 +94,9 @@ Set `NCBI_API_KEY` to raise the PubMed rate ceiling from 3/s to 10/s.
   title={A Concept-Based Interpretability Benchmark for Pathology Foundation Models},
   author={Zhang, Xinhe and Karla{\v{s}}, Bojan and Kim, Minjun and Marin-Llobet, Arnau and Jin, Pengfei and Wu, Yichen and Li, Na and Semenov, Yevgeniy and Li, Quanzheng},
   booktitle={International Conference on Learning Representations},
-  year={2027}
+  year={2027},
+  eprint={2612.32435},
+  archivePrefix={arXiv}
 }
 ```
 
